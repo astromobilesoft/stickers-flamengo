@@ -1,4 +1,4 @@
-nata{
+{
    "android_play_store_link":"https://play.google.com/store/apps/details?id=com.astromobile.stickers.flamengo",
    "ios_app_store_link":"",
    "sticker_packs":[
@@ -8,7 +8,7 @@ nata{
          "animated_sticker_pack":false,
          "stickers":"15"
       },
-       {
+      {
          "identifier":"natal2",
          "name":"Feliz Natal (2)",
          "animated_sticker_pack":false,
